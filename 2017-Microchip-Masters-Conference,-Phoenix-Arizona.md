@@ -5,26 +5,36 @@ Here is a link to the [Microchip Masters Conference](http://techtrain.microchip.
 If I were to attend the conference and pre conference, it would span the dates of August 14 to August 19 inclusive. Due to Hawaiian Airlines schedule, I'd need to arrive one day before, and leave one day afterwards.
 
 # Out of State Travel Checklist
-
+###
 ## Air
 ### Depart
 Honolulu, Oahu to Phoenix, Arizona  ·  Sunday, August 13, 2017
 HA 36 HNL to PHX 12:40PM - 9:45PM 6h 5m
-
+###
 ### Return
 Phoenix, Arizona to Honolulu, Oahu  ·  Sunday, August 20, 2017
 HA 35 PHX to HNL 7:45AM - 11:25AM 6h 40m
 
 ### TODO:
 Schedule flights from Maui to Honolulu
-
+###
 ## Lodging:
 The conference fees include logging at the JW Marriott Desert Ridge Resort where the conference is being held.
-
+###
 ## M & IE:
 Not sure what this means...
-
+If it means meals, the meals are covered by the registration costs.
+###
 ## Ground Transportation:
 I have received an estimate of $60 from the Phoenix Airport to the Marriott.
+###
+## Registration
 Early registration for the pre conference costs $1,308
 Early registration for the conference costs $1,686.
+Registration does not open until April
+###
+## Baggage Fees
+There will be 4 legs on this trip: OGG->HNL->PHX->HNL->OGG. I think it is appropriate to bring a suitcase given that the conference is about a week long, so $25x4 = $100?
+###
+## Parking
+Parking at OGG is $15 per day. $15x7 = $105
